@@ -1,0 +1,48 @@
+{
+  "ClaimId": "CLM-2026-00002",
+  "SubmissionDate": "2026-05-28",
+  "Provider": {
+    "NPI": "1234567890",
+    "Name": "Riverside Medical Center",
+    "TaxId": "XX-XXXXXXX",
+    "Address": {
+      "Street": "4500 River Bend Drive",
+      "City": "Alexandria",
+      "State": "VA",
+      "Zip": "22301"
+    }
+  },
+  "Patient": {
+    "MemberId": "MBR-900100201",
+    "FirstName": "James",
+    "LastName": "Okafor",
+    "DateOfBirth": "1972-11-08",
+    "Gender": "M",
+    "InsurancePlan": "Aetna HMO Standard"
+  },
+  "Diagnosis": [],
+  "Procedures": [
+    {
+      "CPTCode": "99214",
+      "Description": "Office visit, established patient, high complexity",
+      "DateOfService": "",
+      "Units": 1,
+      "ChargeAmount": 245.00
+    },
+    {
+      "CPTCode": "20610",
+      "Description": "Arthrocentesis, major joint",
+      "DateOfService": "2026-05-22",
+      "Units": 1,
+      "ChargeAmount": 320.00
+    }
+  ],
+  "PriorAuthorization": {
+    "Required": true,
+    "AuthorizationNumber": "",
+    "Status": ""
+  },
+  "TotalChargeAmount": 565.00,
+  "PlaceOfService": "11",
+  "BillingType": "Professional"
+}

@@ -1,0 +1,54 @@
+{
+  "ClaimId": "CLM-2026-00005",
+  "SubmissionDate": "2026-05-28",
+  "Provider": {
+    "NPI": "9876543210",
+    "Name": "Capital Orthopedics",
+    "TaxId": "XX-XXXXXXX",
+    "Address": {
+      "Street": "8100 Professional Place",
+      "City": "Tysons",
+      "State": "VA",
+      "Zip": "22182"
+    }
+  },
+  "Patient": {
+    "MemberId": "",
+    "FirstName": "Sarah",
+    "LastName": "Williams",
+    "DateOfBirth": "",
+    "Gender": "F",
+    "InsurancePlan": ""
+  },
+  "Diagnosis": [
+    {
+      "Code": "M23.21",
+      "Description": "Derangement of meniscus due to old tear, right knee",
+      "Type": "Principal"
+    }
+  ],
+  "Procedures": [
+    {
+      "CPTCode": "29881",
+      "Description": "Arthroscopy, knee, surgical; with meniscectomy",
+      "DateOfService": "2026-06-15",
+      "Units": 1,
+      "ChargeAmount": 4500.00
+    },
+    {
+      "CPTCode": "29877",
+      "Description": "Arthroscopy, knee, surgical; debridement/shaving of articular cartilage",
+      "DateOfService": "2026-06-15",
+      "Units": 1,
+      "ChargeAmount": 2200.00
+    }
+  ],
+  "PriorAuthorization": {
+    "Required": true,
+    "AuthorizationNumber": "PA-2026-55103",
+    "Status": "Pending"
+  },
+  "TotalChargeAmount": 6700.00,
+  "PlaceOfService": "24",
+  "BillingType": "Professional"
+}

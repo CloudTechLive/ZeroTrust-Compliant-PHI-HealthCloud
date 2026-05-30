@@ -1,0 +1,59 @@
+{
+  "ClaimId": "CLM-2026-00001",
+  "SubmissionDate": "2026-05-28",
+  "Provider": {
+    "NPI": "1234567890",
+    "Name": "Riverside Medical Center",
+    "TaxId": "XX-XXXXXXX",
+    "Address": {
+      "Street": "4500 River Bend Drive",
+      "City": "Alexandria",
+      "State": "VA",
+      "Zip": "22301"
+    }
+  },
+  "Patient": {
+    "MemberId": "MBR-900100200",
+    "FirstName": "Maria",
+    "LastName": "Santos",
+    "DateOfBirth": "1985-03-15",
+    "Gender": "F",
+    "InsurancePlan": "BlueCross PPO Gold"
+  },
+  "Diagnosis": [
+    {
+      "Code": "M54.5",
+      "Description": "Low back pain",
+      "Type": "Principal"
+    },
+    {
+      "Code": "M47.816",
+      "Description": "Spondylosis without myelopathy, lumbar region",
+      "Type": "Secondary"
+    }
+  ],
+  "Procedures": [
+    {
+      "CPTCode": "99213",
+      "Description": "Office visit, established patient, moderate complexity",
+      "DateOfService": "2026-05-20",
+      "Units": 1,
+      "ChargeAmount": 185.00
+    },
+    {
+      "CPTCode": "72148",
+      "Description": "MRI lumbar spine without contrast",
+      "DateOfService": "2026-05-20",
+      "Units": 1,
+      "ChargeAmount": 1250.00
+    }
+  ],
+  "PriorAuthorization": {
+    "Required": true,
+    "AuthorizationNumber": "PA-2026-44821",
+    "Status": "Approved"
+  },
+  "TotalChargeAmount": 1435.00,
+  "PlaceOfService": "11",
+  "BillingType": "Professional"
+}

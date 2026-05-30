@@ -1,0 +1,54 @@
+{
+  "ClaimId": "CLM-2026-00003",
+  "SubmissionDate": "2026-05-28",
+  "Provider": {
+    "NPI": "",
+    "Name": "Downtown Urgent Care",
+    "TaxId": "",
+    "Address": {
+      "Street": "1200 K Street NW",
+      "City": "Washington",
+      "State": "DC",
+      "Zip": "20005"
+    }
+  },
+  "Patient": {
+    "MemberId": "MBR-900100202",
+    "FirstName": "Aisha",
+    "LastName": "Patel",
+    "DateOfBirth": "1990-07-22",
+    "Gender": "F",
+    "InsurancePlan": "UnitedHealth Choice Plus"
+  },
+  "Diagnosis": [
+    {
+      "Code": "J06.9",
+      "Description": "Acute upper respiratory infection, unspecified",
+      "Type": "Principal"
+    }
+  ],
+  "Procedures": [
+    {
+      "CPTCode": "99203",
+      "Description": "Office visit, new patient, low complexity",
+      "DateOfService": "2026-05-25",
+      "Units": 1,
+      "ChargeAmount": 165.00
+    },
+    {
+      "CPTCode": "87880",
+      "Description": "Strep A test, rapid",
+      "DateOfService": "2026-05-25",
+      "Units": 1,
+      "ChargeAmount": 45.00
+    }
+  ],
+  "PriorAuthorization": {
+    "Required": false,
+    "AuthorizationNumber": "",
+    "Status": ""
+  },
+  "TotalChargeAmount": 210.00,
+  "PlaceOfService": "20",
+  "BillingType": "Professional"
+}
