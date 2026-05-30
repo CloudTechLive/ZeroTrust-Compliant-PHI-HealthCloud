@@ -1,0 +1,16 @@
+name: CheckovTerraformScan
+on:
+  pull_request:
+    branches: [main]
+    paths: ['Terraform/**']
+jobs:
+  CheckovScan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: bridgecrewio/checkov-action@master
+        with:
+          directory: Terraform/
+          framework: terraform
+          output_format: cli,sarif
+          soft_fail: false

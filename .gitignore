@@ -1,0 +1,96 @@
+# ============================================================
+# ZeroTrust-Compliant-PHI-HealthCloud — .gitignore
+# NEVER commit real credentials, account IDs, or PHI data
+# ============================================================
+
+# Terraform real values — use *.tfvars.example instead
+*.tfvars
+!*.tfvars.example
+**/.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfstate.*.backup
+.terraform.lock.hcl
+Terraform/.terraform/
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+crash.log
+crash.*.log
+
+# Ansible real inventory and vault files
+Ansible/Inventory/ProductionHosts.ini
+Ansible/Inventory/StagingHosts.ini
+*.vault
+*.vault.yml
+.vault_pass
+AnsibleVaultPassword.txt
+
+# Packer real variable files
+Packer/Variables/*.pkrvars.hcl
+!Packer/Variables/*.pkrvars.hcl.example
+
+# AWS credentials and config — never committed
+.aws/
+*_credentials
+*.pem
+*.key
+AwsCredentials.json
+*AccessKeys*.csv
+
+# Lambda secrets and local config
+Lambda/**/.env
+Lambda/**/Config.json
+Lambda/**/LocalConfig.json
+
+# Prowler scan output — may contain real findings
+Security/Prowler/Output/
+Security/Prowler/Reports/
+*.prowler.json
+*.prowler.csv
+*.prowler.html
+
+# Trivy output
+Security/Trivy/Output/
+*.trivy.json
+
+# Environment files — real values never committed
+.env
+.env.local
+.env.production
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+Lambda/**/__pycache__/
+
+# Node (for any tooling)
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# GitHub Actions local secrets
+.actrc
+.secrets
+
+# Pre-commit cache
+.pre-commit-cache/

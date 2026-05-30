@@ -1,0 +1,21 @@
+name: AnsibleCisBenchmark
+on:
+  pull_request:
+    branches: [main]
+    paths: ['Ansible/**']
+jobs:
+  AnsibleLint:
+    name: Ansible Lint and Syntax Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install Ansible and lint
+        run: pip install ansible ansible-lint
+      - name: Ansible lint
+        run: ansible-lint Ansible/Playbooks/
+      - name: Syntax check
+        run: >
+          ansible-playbook
+          Ansible/Playbooks/ApplyAmazonLinux2023CisBenchmark.yml
+          --syntax-check

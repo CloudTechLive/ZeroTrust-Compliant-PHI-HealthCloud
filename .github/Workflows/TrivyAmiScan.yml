@@ -1,0 +1,17 @@
+name: TrivyAmiScan
+on:
+  workflow_run:
+    workflows: [PackerBuildHardenedAmi]
+    types: [completed]
+jobs:
+  TrivyAmiScan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aquasecurity/trivy-action@master
+        with:
+          scan-type: fs
+          scan-ref: Lambda/BedrockClaimProcessor
+          severity: CRITICAL,HIGH
+          exit-code: 1
+          format: table

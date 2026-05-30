@@ -1,0 +1,27 @@
+name: ProwlerHipaaScan
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  ProwlerHipaaAudit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_OIDC_ROLE_ARN }}
+          aws-region: us-east-1
+      - run: pip install prowler
+      - run: |
+          prowler aws \
+            --compliance hipaa_aws \
+            --output-formats json html \
+            --output-directory Security/Prowler/Output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ProwlerHipaaResults
+          path: Security/Prowler/Output/

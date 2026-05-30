@@ -1,0 +1,25 @@
+name: TerraformPlan
+on:
+  pull_request:
+    branches: [main]
+    paths: ['Terraform/**']
+permissions:
+  id-token: write
+  contents: read
+  pull-requests: write
+jobs:
+  TerraformPlan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_OIDC_ROLE_ARN }}
+          aws-region: us-east-1
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "~> 1.7"
+      - run: terraform init
+        working-directory: Terraform/Environments/Production
+      - run: terraform plan -no-color
+        working-directory: Terraform/Environments/Production
