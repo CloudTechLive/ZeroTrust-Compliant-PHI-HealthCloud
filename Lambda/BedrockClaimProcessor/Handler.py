@@ -28,7 +28,7 @@ from CloudWatchMetadataLogger import LogClaimProcessed, LogClaimRejected
 BedrockClient = boto3.client("bedrock-runtime", region_name="us-east-1")
 
 # Model configuration
-MODEL_ID = "anthropic.claude-sonnet-4-20250514"
+MODEL_ID = "us.anthropic.claude-sonnet-4-5-20250929-v1:0"
 MAX_TOKENS = 2048
 
 

@@ -24,7 +24,7 @@ variable "KmsPhiKeyArn" {
 variable "BedrockModelArn" {
   description = "ARN of the Bedrock model approved for PHI workloads"
   type        = string
-  default     = "arn:aws:bedrock:us-east-1::foundation-model/anthropic.claude-sonnet-4-20250514"
+  default     = "arn:aws:bedrock:us-east-1::foundation-model/us.anthropic.claude-sonnet-4-5-20250929-v1:0"
 }
 variable "LogArchiveBucketName" {
   description = "S3 log archive bucket in the Security account"

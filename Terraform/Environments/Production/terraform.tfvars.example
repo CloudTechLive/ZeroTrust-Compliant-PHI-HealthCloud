@@ -5,5 +5,5 @@ AwsRegion            = "us-east-1"
 VpcCidr              = "10.0.0.0/16"
 PrivateSubnetCidrs   = ["10.0.1.0/24", "10.0.2.0/24"]
 KmsPhiKeyArn         = "arn:aws:kms:us-east-1:222222222222:key/example-key-id"
-BedrockModelArn      = "arn:aws:bedrock:us-east-1::foundation-model/anthropic.claude-sonnet-4-20250514"
+BedrockModelArn      = "arn:aws:bedrock:us-east-1::foundation-model/us.anthropic.claude-sonnet-4-5-20250929-v1:0"
 LogArchiveBucketName = "example-zerotrust-log-archive-use1"
